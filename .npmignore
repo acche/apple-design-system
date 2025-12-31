@@ -1,0 +1,12 @@
+# Development files
+demo.html
+.git
+.github
+node_modules
+
+# Documentation (optional - you may keep README)
+# README.md
+
+# Other
+.DS_Store
+*.log

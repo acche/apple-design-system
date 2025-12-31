@@ -1,0 +1,24 @@
+/**
+ * Apple Design System
+ * Extracted from apps.apple.com
+ * 
+ * A complete CSS framework based on Apple's App Store design language.
+ * 
+ * Features:
+ * - Design tokens (colors, typography, spacing, shadows)
+ * - Automatic dark mode support
+ * - High contrast accessibility support
+ * - Pre-built components (buttons, cards, modals, forms)
+ * - Material (frosted glass) effects
+ * - Utility classes
+ * 
+ * CDN Usage:
+ *   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/yourusername/apple-design-system@main/dist/apple-design-system.min.css">
+ * 
+ * NPM Usage:
+ *   npm install apple-design-system
+ *   @import "apple-design-system";
+ */
+
+@import url("tokens.css");
+@import url("components.css");

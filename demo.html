@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apple Design System - Demo</title>
+  <link rel="stylesheet" href="index.css">
+  <style>
+    .demo-section {
+      padding: var(--space-8) var(--gutter);
+      border-bottom: 1px solid var(--divider);
+    }
+    .demo-section:last-child {
+      border-bottom: none;
+    }
+    .demo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: var(--space-4);
+      margin-top: var(--space-4);
+    }
+    .color-swatch {
+      height: 60px;
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: flex-end;
+      padding: var(--space-2);
+    }
+    .color-swatch span {
+      font: var(--caption);
+      background: rgba(255,255,255,0.9);
+      color: #000;
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+    .demo-card {
+      padding: var(--space-6);
+    }
+    .demo-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-4);
+      margin-top: var(--space-4);
+      align-items: center;
+    }
+  </style>
+</head>
+<body>
+  
+  <!-- Header -->
+  <header class="material-header" style="position: sticky; top: 0; z-index: var(--z-sticky); padding: var(--space-4) var(--gutter); border-bottom: 1px solid var(--divider);">
+    <div class="flex items-center justify-between">
+      <h1 class="title-1-emphasized">Apple Design System</h1>
+      <nav class="flex gap-6">
+        <a href="#colors" class="text-secondary">Colors</a>
+        <a href="#typography" class="text-secondary">Typography</a>
+        <a href="#buttons" class="text-secondary">Buttons</a>
+        <a href="#cards" class="text-secondary">Cards</a>
+        <a href="#forms" class="text-secondary">Forms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Colors Section -->
+    <section id="colors" class="demo-section">
+      <h2 class="title-2-emphasized">System Colors</h2>
+      <p class="text-secondary mt-2">A vibrant palette of system colors that automatically adapt to dark mode.</p>
+      
+      <div class="demo-grid">
+        <div class="color-swatch" style="background: var(--system-red);"><span>Red</span></div>
+        <div class="color-swatch" style="background: var(--system-orange);"><span>Orange</span></div>
+        <div class="color-swatch" style="background: var(--system-yellow);"><span>Yellow</span></div>
+        <div class="color-swatch" style="background: var(--system-green);"><span>Green</span></div>
+        <div class="color-swatch" style="background: var(--system-mint);"><span>Mint</span></div>
+        <div class="color-swatch" style="background: var(--system-teal);"><span>Teal</span></div>
+        <div class="color-swatch" style="background: var(--system-cyan);"><span>Cyan</span></div>
+        <div class="color-swatch" style="background: var(--system-blue);"><span>Blue</span></div>
+        <div class="color-swatch" style="background: var(--system-indigo);"><span>Indigo</span></div>
+        <div class="color-swatch" style="background: var(--system-purple);"><span>Purple</span></div>
+        <div class="color-swatch" style="background: var(--system-pink);"><span>Pink</span></div>
+        <div class="color-swatch" style="background: var(--system-brown);"><span>Brown</span></div>
+      </div>
+
+      <h3 class="title-3-emphasized mt-4">Gray Scale</h3>
+      <div class="demo-grid">
+        <div class="color-swatch" style="background: var(--system-gray);"><span>Gray</span></div>
+        <div class="color-swatch" style="background: var(--system-gray-2);"><span>Gray 2</span></div>
+        <div class="color-swatch" style="background: var(--system-gray-3);"><span>Gray 3</span></div>
+        <div class="color-swatch" style="background: var(--system-gray-4);"><span>Gray 4</span></div>
+        <div class="color-swatch" style="background: var(--system-gray-5);"><span>Gray 5</span></div>
+        <div class="color-swatch" style="background: var(--system-gray-6);"><span>Gray 6</span></div>
+      </div>
+    </section>
+
+    <!-- Typography Section -->
+    <section id="typography" class="demo-section">
+      <h2 class="title-2-emphasized">Typography</h2>
+      <p class="text-secondary mt-2">A complete type system with semantic font styles.</p>
+      
+      <div class="mt-4" style="display: flex; flex-direction: column; gap: var(--space-3);">
+        <p class="large-title">Large Title</p>
+        <p class="large-title-emphasized">Large Title Emphasized</p>
+        <p class="title-1">Title 1</p>
+        <p class="title-1-emphasized">Title 1 Emphasized</p>
+        <p class="title-2">Title 2</p>
+        <p class="title-2-emphasized">Title 2 Emphasized</p>
+        <p class="title-3">Title 3</p>
+        <p class="title-3-emphasized">Title 3 Emphasized</p>
+        <p class="headline">Headline</p>
+        <p class="body">Body text for reading content</p>
+        <p class="body-emphasized">Body Emphasized</p>
+        <p class="callout">Callout text</p>
+        <p class="subhead text-secondary">Subhead (Secondary)</p>
+        <p class="footnote text-tertiary">Footnote (Tertiary)</p>
+        <p class="caption text-secondary">Caption</p>
+      </div>
+    </section>
+
+    <!-- Buttons Section -->
+    <section id="buttons" class="demo-section">
+      <h2 class="title-2-emphasized">Buttons</h2>
+      <p class="text-secondary mt-2">Pill-shaped buttons with multiple variants.</p>
+      
+      <div class="demo-row">
+        <a href="#" class="btn btn-primary">Get</a>
+        <a href="#" class="btn btn-secondary">Open</a>
+        <a href="#" class="btn btn-gray">Download</a>
+      </div>
+
+      <h3 class="title-3-emphasized mt-4">Button Sizes</h3>
+      <div class="demo-row">
+        <a href="#" class="btn btn-primary btn-sm">Small</a>
+        <a href="#" class="btn btn-primary">Default</a>
+        <a href="#" class="btn btn-primary btn-lg">Large</a>
+      </div>
+
+      <h3 class="title-3-emphasized mt-4">On Dark Background</h3>
+      <div class="demo-row" style="background: linear-gradient(135deg, #1a1a2e, #16213e); padding: var(--space-6); border-radius: var(--radius-lg);">
+        <a href="#" class="btn btn-transparent">Transparent</a>
+        <a href="#" class="btn btn-primary">Primary</a>
+      </div>
+    </section>
+
+    <!-- Cards Section -->
+    <section id="cards" class="demo-section">
+      <h2 class="title-2-emphasized">Cards</h2>
+      <p class="text-secondary mt-2">Card components with subtle shadows.</p>
+      
+      <div class="demo-grid" style="margin-top: var(--space-6);">
+        <div class="card demo-card">
+          <h3 class="headline">Basic Card</h3>
+          <p class="text-secondary mt-2">A simple card with shadow.</p>
+        </div>
+        
+        <div class="card card-hover demo-card">
+          <h3 class="headline">Hover Card</h3>
+          <p class="text-secondary mt-2">Hover me for effect!</p>
+        </div>
+        
+        <div class="card demo-card" style="background: linear-gradient(135deg, var(--system-purple), var(--system-pink));">
+          <h3 class="headline" style="color: white;">Gradient Card</h3>
+          <p style="color: rgba(255,255,255,0.8);" class="mt-2">With gradient background.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Material Section -->
+    <section id="material" class="demo-section" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); margin: 0 calc(var(--gutter) * -1); padding: var(--space-8) var(--gutter);">
+      <h2 class="title-2-emphasized" style="color: white;">Material (Frosted Glass)</h2>
+      <p style="color: rgba(255,255,255,0.8);" class="mt-2">Apple's signature frosted glass effect.</p>
+      
+      <div class="demo-grid" style="margin-top: var(--space-6);">
+        <div class="material rounded-lg" style="padding: var(--space-6);">
+          <h3 class="headline">Material Default</h3>
+          <p class="text-secondary mt-2">Ultra-thick material</p>
+        </div>
+        
+        <div class="material material-thin rounded-lg" style="padding: var(--space-6);">
+          <h3 class="headline">Material Thin</h3>
+          <p class="text-secondary mt-2">More transparent</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Forms Section -->
+    <section id="forms" class="demo-section">
+      <h2 class="title-2-emphasized">Form Elements</h2>
+      <p class="text-secondary mt-2">Clean form inputs and controls.</p>
+      
+      <div style="max-width: 400px; margin-top: var(--space-6);">
+        <div class="mb-4">
+          <label class="subhead-emphasized text-secondary" style="display: block; margin-bottom: var(--space-2);">Text Input</label>
+          <input type="text" placeholder="Enter your name">
+        </div>
+        
+        <div class="mb-4">
+          <label class="subhead-emphasized text-secondary" style="display: block; margin-bottom: var(--space-2);">Email</label>
+          <input type="email" placeholder="you@example.com">
+        </div>
+        
+        <div class="mb-4">
+          <label class="subhead-emphasized text-secondary" style="display: block; margin-bottom: var(--space-2);">Select</label>
+          <select>
+            <option>Option 1</option>
+            <option>Option 2</option>
+            <option>Option 3</option>
+          </select>
+        </div>
+        
+        <div class="mb-4 flex items-center gap-3">
+          <label class="toggle">
+            <input type="checkbox" checked>
+            <span class="toggle-slider"></span>
+          </label>
+          <span class="body">Enable notifications</span>
+        </div>
+        
+        <a href="#" class="btn btn-primary w-full text-center">Submit</a>
+      </div>
+    </section>
+
+    <!-- Segmented Control -->
+    <section class="demo-section">
+      <h2 class="title-2-emphasized">Segmented Control</h2>
+      <p class="text-secondary mt-2">iOS-style segmented control.</p>
+      
+      <div class="mt-4">
+        <div class="segmented-control">
+          <button class="segmented-control-item active">All</button>
+          <button class="segmented-control-item">Games</button>
+          <button class="segmented-control-item">Apps</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Badges -->
+    <section class="demo-section">
+      <h2 class="title-2-emphasized">Badges</h2>
+      <div class="demo-row">
+        <span class="badge badge-blue">NEW</span>
+        <span class="badge badge-gray">FREE</span>
+        <span class="badge badge-live">LIVE</span>
+      </div>
+    </section>
+
+    <!-- Loading -->
+    <section class="demo-section">
+      <h2 class="title-2-emphasized">Loading Spinner</h2>
+      <div class="demo-row">
+        <div class="spinner"></div>
+        <span class="text-secondary">Loading...</span>
+      </div>
+    </section>
+
+    <!-- Dark Mode Notice -->
+    <section class="demo-section text-center">
+      <p class="callout text-secondary">
+        💡 This page automatically adapts to your system's dark mode preference.
+        <br>Try toggling your OS dark mode to see the colors change!
+      </p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer style="background: var(--footer-bg); padding: var(--space-8) var(--gutter); text-align: center;">
+    <p class="footnote text-secondary">
+      Extracted from apps.apple.com • For educational purposes only
+    </p>
+  </footer>
+
+</body>
+</html>

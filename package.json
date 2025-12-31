@@ -1,0 +1,43 @@
+{
+  "name": "apple-design-system",
+  "version": "1.0.0",
+  "description": "A CSS framework based on Apple's App Store design language. Features design tokens, dark mode, frosted glass effects, and pre-built components.",
+  "keywords": [
+    "css",
+    "framework",
+    "apple",
+    "design-system",
+    "ui",
+    "components",
+    "dark-mode",
+    "frosted-glass"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "homepage": "https://github.com/yourusername/apple-design-system",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/apple-design-system.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/apple-design-system/issues"
+  },
+  "main": "index.css",
+  "style": "index.css",
+  "files": [
+    "index.css",
+    "tokens.css",
+    "components.css",
+    "dist/"
+  ],
+  "scripts": {
+    "build": "npm run build:minify",
+    "build:minify": "npx lightningcss --minify --bundle index.css -o dist/apple-design-system.min.css",
+    "build:all": "npm run build:bundle && npm run build:minify",
+    "build:bundle": "cat tokens.css components.css > dist/apple-design-system.css",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "lightningcss-cli": "^1.28.0"
+  }
+}
