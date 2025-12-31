@@ -19,10 +19,10 @@ A CSS framework extracted from [apps.apple.com](https://apps.apple.com), impleme
 
 ```html
 <!-- Minified (recommended) -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/yourusername/apple-design-system@main/dist/apple-design-system.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/acche/apple-design-system@main/dist/apple-design-system.min.css">
 
 <!-- Full version -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/yourusername/apple-design-system@main/dist/apple-design-system.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/acche/apple-design-system@main/dist/apple-design-system.css">
 ```
 
 ### Option 2: NPM
@@ -60,7 +60,7 @@ Download the files from `dist/` folder and include in your project.
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/yourusername/apple-design-system@main/dist/apple-design-system.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/acche/apple-design-system@main/dist/apple-design-system.min.css">
 </head>
 <body>
   <div class="card p-6">

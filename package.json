@@ -14,13 +14,13 @@
   ],
   "author": "Your Name",
   "license": "MIT",
-  "homepage": "https://github.com/yourusername/apple-design-system",
+  "homepage": "https://github.com/acche/apple-design-system",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/apple-design-system.git"
+    "url": "https://github.com/acche/apple-design-system.git"
   },
   "bugs": {
-    "url": "https://github.com/yourusername/apple-design-system/issues"
+    "url": "https://github.com/acche/apple-design-system/issues"
   },
   "main": "index.css",
   "style": "index.css",
