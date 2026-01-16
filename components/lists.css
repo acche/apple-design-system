@@ -1,0 +1,116 @@
+/**
+ * List Patterns
+ * Extracted from Apple Design System (Settings/Table View styles)
+ */
+
+/* ========================================
+   COMMON LIST STYLES
+   ======================================== */
+.list {
+    background-color: var(--content-bg);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    margin-bottom: var(--space-6);
+}
+
+.list-item {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    /* Standard iOS row height */
+    padding: 10px 16px;
+    background-color: var(--content-bg);
+    border-bottom: 0.5px solid var(--divider);
+    color: var(--color-primary);
+    text-decoration: none;
+    font: var(--body);
+    transition: background-color var(--transition-fast);
+}
+
+.list-item:last-child {
+    border-bottom: none;
+}
+
+.list-item:active {
+    background-color: var(--system-gray-5);
+}
+
+/* List Item Content Layout */
+.list-content {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.list-title {
+    font-weight: var(--font-regular);
+}
+
+.list-value {
+    color: var(--color-secondary);
+    font: var(--body);
+}
+
+/* Icons in Lists */
+.list-icon {
+    width: 29px;
+    height: 29px;
+    border-radius: 7px;
+    /* iOS Icon Shape (approx) */
+    margin-right: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    flex-shrink: 0;
+}
+
+.list-icon svg {
+    width: 18px;
+    height: 18px;
+    fill: currentColor;
+}
+
+/* Chevron (Right Arrow) */
+.list-chevron {
+    width: 14px;
+    height: 14px;
+    margin-left: 8px;
+    opacity: 0.3;
+    color: var(--color-tertiary);
+    transform: translateY(1px);
+    /* Optical adjustment */
+}
+
+/* ========================================
+   INSET GROUPED LIST (Settings Style)
+   ======================================== */
+.list-inset-grouped {
+    margin: 0 var(--space-4) var(--space-6);
+    border-radius: 10px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+@media (min-width: 800px) {
+    .list-inset-grouped {
+        margin: 0 auto var(--space-6);
+        max-width: 640px;
+        /* Readable width on desktop */
+    }
+}
+
+/* List Group Header/Footer */
+.list-header {
+    padding: 0 var(--space-4) 8px;
+    font: var(--footnote);
+    text-transform: uppercase;
+    color: var(--color-secondary);
+    margin-top: var(--space-6);
+}
+
+.list-footer {
+    padding: 8px var(--space-4) 0;
+    font: var(--footnote);
+    color: var(--color-secondary);
+}

@@ -31,10 +31,9 @@
     "dist/"
   ],
   "scripts": {
-    "build": "npm run build:minify",
+    "build": "npm run build:bundle && npm run build:minify",
     "build:minify": "npx lightningcss --minify --bundle index.css -o dist/apple-design-system.min.css",
-    "build:all": "npm run build:bundle && npm run build:minify",
-    "build:bundle": "cat tokens.css components.css > dist/apple-design-system.css",
+    "build:bundle": "npx lightningcss --bundle index.css -o dist/apple-design-system.css",
     "prepublishOnly": "npm run build"
   },
   "devDependencies": {

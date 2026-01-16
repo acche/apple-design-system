@@ -1,0 +1,111 @@
+/**
+ * Icons & Graphics
+ * Extracted from Apple Design System
+ */
+
+/* ========================================
+   APP ICON (Squircle)
+   ======================================== */
+:root {
+    /* Continuous Curve (Squircle-ish) radius for Web */
+    --icon-radius: 22%;
+}
+
+.app-icon {
+    position: relative;
+    display: inline-block;
+    border-radius: var(--icon-radius);
+    overflow: hidden;
+    box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.1);
+    /* Subtle border for light icons on light bg */
+}
+
+/* Standard Sizes */
+.app-icon-xl {
+    width: 128px;
+    height: 128px;
+}
+
+.app-icon-lg {
+    width: 64px;
+    height: 64px;
+}
+
+.app-icon-md {
+    width: 48px;
+    height: 48px;
+}
+
+.app-icon-sm {
+    width: 32px;
+    height: 32px;
+}
+
+.app-icon-xs {
+    width: 24px;
+    height: 24px;
+}
+
+.app-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Shadow variant (iOS Home Screen style) */
+.app-icon-shadow {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12),
+        inset 0 0 0 1px rgba(0, 0, 0, 0.05);
+}
+
+/* ========================================
+   SYMBOL ICONS (SF Symbols shim)
+   ======================================== */
+.symbol {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "SF Pro", sans-serif;
+    /* SF Pro has some symbols, but usually we use SVGs */
+    width: 1em;
+    height: 1em;
+    /* Ensure SVG scaling */
+}
+
+.symbol svg {
+    width: 100%;
+    height: 100%;
+    fill: currentColor;
+}
+
+/* Colored Circular Icons (Settings style) */
+.icon-circle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 29px;
+    height: 29px;
+    border-radius: 7px;
+    color: white;
+}
+
+.icon-blue {
+    background-color: var(--system-blue);
+}
+
+.icon-green {
+    background-color: var(--system-green);
+}
+
+.icon-red {
+    background-color: var(--system-red);
+}
+
+.icon-orange {
+    background-color: var(--system-orange);
+}
+
+.icon-gray {
+    background-color: var(--system-gray);
+}
